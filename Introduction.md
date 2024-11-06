@@ -5,7 +5,7 @@ Download the model
 The model can be downloaded in two ways:
 
 1. Access a zip file here: [Zip] --- ADD ZIP
-2. Clone the open source model repository from here: [Repo](https://github.com/Triangle-Modeling-and-Analytics/TRMG2)
+2. Clone the open source model repository from here: --- ADD REPO
 The model downloaded from the repository will be the latest official version of the MRM. 
 
 Clone or unzip your model to the following directory: C:\Users\YourUsername\Documents
