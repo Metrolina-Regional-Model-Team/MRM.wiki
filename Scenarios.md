@@ -42,7 +42,9 @@ If se data alterations are involved in this scenario (e.g. you're running the 20
   Many of the model's parameters are stored in CSV files to make viewing them in GitHub easier. The flowchart can be used to browse to those files or open 
   them in TransCAD. Currently, CSV files cannot be edited in TransCAD, but this is under active development.
 
-> 4. From the MRM menu, highlight the new scenario, and select "Create Scenario" from MRM menu option. Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step.
+> 4. From the MRM menu, highlight the new scenario, and select "Create Scenario" from MRM menu option. 
+
+Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step.
 
 # Run Scenarios
 The scenario can be run using the green play arrow in the toolbar. This is the most common method. Alternatively, individual model steps can be run by right clicking them in the flowchart and choosing the relevant option under the "Run" context menu. Note that "Run Model to Here" will run the model to this step but will not run this step.
