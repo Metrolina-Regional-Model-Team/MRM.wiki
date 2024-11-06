@@ -8,4 +8,4 @@ The model can be downloaded in two ways:
 2. Clone the open source model repository from here: --- ADD REPO
 The model downloaded from the repository will be the latest official version of the MRM. 
 
-Clone or unzip your model to the following directory: C:\Users\YourUsername\Documents
+Clone or unzip the model to the following directory: C:\Users\YourUsername\Documents
