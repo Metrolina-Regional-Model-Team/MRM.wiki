@@ -31,9 +31,15 @@ This will have the same parameters as the base year scenario, but importantly, a
 
 Name the new scenario and create a location for the output folder, accepting all other defaults, and click "OK". Click "OK" again to close the scenario dialog box.
 
+![image](https://github.com/user-attachments/assets/c1976f3c-592f-4dbd-bc44-34034bc8b9cf)
+
+
 > 3. Check/modify common scenario input parameters:
 
 Select the created scenario (e.g. test) from the scenario dropdown box and double click empty space in the flowchart to open the parameter editor, or select the "Modify Parameters" menu option.
+
+![image](https://github.com/user-attachments/assets/4c1be4fc-6e42-4dfb-8573-da8ec1cf4c80)
+
 
 Make sure that the Scenario Folder is pointing to the correct location. To change it, click on the folder icon on the right. In the pop-up, select the folder location in the "Value" section and browse to the correct folder location in the dropdown.
 
