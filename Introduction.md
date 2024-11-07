@@ -8,7 +8,7 @@ The model can be downloaded in two ways:
 2. Clone the open source model repository from here: [Repo](https://github.com/Metrolina-Regional-Model-Team/MRM)
 The model downloaded from the repository will be the latest official version of the MRM. 
 
-Clone or unzip the model to the following directory:
+**Clone or unzip the model to the following directory:**
 C:\Users\YourUsername\Documents.
 
 Be sure to replace YourUsername with your actual Windows username.
