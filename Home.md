@@ -1,4 +1,4 @@
-Welcome to the Metrolina wiki! 
+Welcome to the Metrolina Regional Model wiki! 
 
 MRM is the primary forecasting and analysis tool used for regional transportation planning processes in the Metrolina region. The MRM is used for the development of the Metropolitan Transportation Plan (MTP), Air Quality Conformity Analysis and Determination, and the Transportation Improvement Program (TIP). The model is also intended to be used as a tool for other transportation planning needs in the area including preparing traffic forecasts, studying transit and multi-modal systems, testing the impacts of system improvements, and analyzing socioeconomic changes in the Metrolina region. 
 
