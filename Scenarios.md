@@ -8,7 +8,7 @@ To run an official scenario, use the scenario dropdown menu as shown below to se
 <img width="400" alt="scenarios" src="https://github.com/user-attachments/assets/9ac0e30b-a733-4225-9232-639941721e3c">
 
 
-Once the scenario is selected in the MRM drop down menu, choose "Create Scenario."
+Once the scenario is selected in the MRM drop down menu, choose "Create Scenario" under the "Metrolina" tab
 
 <img width="161" alt="create_scenario" src="https://github.com/user-attachments/assets/71e61c7b-8e38-45c3-a03f-eb40ed5c504d">
 
@@ -54,4 +54,6 @@ Note that this step is REQUIRED and must be run without error. If an error messa
 
 # Run Scenarios
 The scenario can be run using the green play arrow in the toolbar. This is the most common method. Alternatively, individual model steps can be run by right clicking them in the flowchart and choosing the relevant option under the "Run" context menu. Note that "Run Model to Here" will run the model to this step but will not run this step.
+
+![Run Individual Steps](https://github.com/user-attachments/assets/f7ad9d6c-777b-4a14-af7c-b7858454fb9b)
 ***
