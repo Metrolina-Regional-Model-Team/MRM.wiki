@@ -8,7 +8,7 @@ To run an official scenario, use the scenario dropdown menu as shown below to se
 <img width="400" alt="scenarios" src="https://github.com/user-attachments/assets/9ac0e30b-a733-4225-9232-639941721e3c">
 
 
-Once the scenario is selected in the MRM drop down menu, choose "Create Scenario" under the "Metrolina" tab
+Once the scenario is selected in the MRM drop down menu, choose "Create Scenario" under the "Metrolina" tab.
 
 <img width="161" alt="create_scenario" src="https://github.com/user-attachments/assets/71e61c7b-8e38-45c3-a03f-eb40ed5c504d">
 
