@@ -13,7 +13,7 @@ The model downloaded from the repository will be the latest official version of 
 # Open the model
 Find the 'tdm.model' file, drag and drop it into TransCAD (or from TC, use File -> Open).
 
-All model scripts are compiled automatically when the flowchart is opened. This simplifies model installation and also ensures that the latest scripts are used.
+All model scripts are compiled automatically when the flowchart is opened. This simplifies model installation and also ensures that the latest scripts are used. Before beginning a run, ensure you have a minimum of 75 GB available on your C drive per HY run.
 
 # Model Numbering Convention
 MRM24(a)v(b).(c).(d)
