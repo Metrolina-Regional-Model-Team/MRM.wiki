@@ -1,8 +1,6 @@
 # Model Area
 The MRM covers 13 counties in the bi-state region of North and South Carolina. These include the counties of Anson, Cabarrus, extreme southeastern Catawba, Cleveland, Gaston, Iredell, Lincoln, Mecklenburg, Rowan, Stanly, and Union in North Carolina, and the northern panhandle of Lancaster County and York County in South Carolina. 
 
-(Insert Metrolina Regional Model Map)
-
 # TAZs and SE Data
 ## Traffic Analysis Zones
 The Traffic Analysis Zone (TAZ) layer is the geographic layer to which all socioeconomic data is aggregated for the model region. Each TAZ is identified by a unique TAZ ID number, organized by county, that can be joined with a socioeconomic database.
