@@ -15,19 +15,19 @@ A typical model application scenario involving TAZ modification may include aggr
 ### TAZ Files
 Any change in the TAZ structure would require modifications to the following seven files: 
 
-> 1. TAZ file “tazXXXX.dbd” located under C:\MRM22\TAZ 
+> 1. TAZ file “tazXXXX.dbd” located under C:\MRM\TAZ 
 
-> 2. TAZ file “tazXXXX_noExtSta.dbd” located under C:\MRM22\TAZ 
+> 2. TAZ file “tazXXXX_noExtSta.dbd” located under C:\MRM\TAZ 
 
 > 3. The master network file MasterLinks.dbd under “C:\MRM\MasterNet” 
 
 > 4. The socioeconomic data file located in the land use folder under the horizon year folder. For example, the land use file for 2025 would be “SE_2025_TAZXXXX.bin” located under “C:\MRM22\2025\landuse\” 
 
-> 5. The file “TAZNeighbors_Pct.ASC” located under “C:\MRM22\TAZ” also needs to be updated with the new modified TAZ structure. 
+> 5. The file “TAZNeighbors_Pct.ASC” located under “C:\MRM\TAZ” also needs to be updated with the new modified TAZ structure. 
 
-> 6. The file “TAZ_ATYPE_template.dbf” located under C:\MRM22\MS_Control_Template needs to be updated for parking cost and CBD definition for mode choice. 
+> 6. The file “TAZ_ATYPE_template.dbf” located under C:\MRM\MS_Control_Template needs to be updated for parking cost and CBD definition for mode choice. 
 
-> 7. The file “PUMAequi.prn” file located under C:\MRM22\TAZ 
+> 7. The file “PUMAequi.prn” file located under C:\MRM\TAZ 
 
 The steps below explain the process for making a TAZ file modification: 
 
