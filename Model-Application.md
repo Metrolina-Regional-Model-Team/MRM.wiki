@@ -38,7 +38,7 @@ The steps below explain the process for making a TAZ file modification:
 
 | State Code | County Code | County Name | Range of TAZ's |
 |-------------|-------------|-------------|----------------|
-| 37          | 07          | Anson       | X-XXXX         |
+| 37          | 07          | Anson       | 8501- 9000     |
 | 37          | 25          | Cabarrus    | 1-999          |
 | 37          | 35          | Catawba     | 6500-6999      |
 | 37          | 45          | Cleveland   | 4001-4999      |
@@ -47,7 +47,7 @@ The steps below explain the process for making a TAZ file modification:
 | 37          | 109         | Lincoln     | 6001-6499      |
 | 37          | 119         | Mecklenburg | 10001-11999    |
 | 37          | 159         | Rowan       | 1001-1999      |
-| 37          | 167         | Stanly      | 8001-8999      |
+| 37          | 167         | Stanly      | 8001-8500      |
 | 37          | 179         | Union       | 9001-9999      |
 | 45          | 57          | Lancaster   | 7001-7999      |
 | 45          | 91          | York        | 3001-3999      |
