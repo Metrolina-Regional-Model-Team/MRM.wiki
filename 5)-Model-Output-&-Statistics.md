@@ -8,16 +8,16 @@ As part of the statistics generating process, the user will need to open the run
 
 The import may take up to 2 minutes. Once the import is complete, a pop up will appear that states ‘Check that all files have been imported to tabs’. The user should confirm that 21 new tabs have appeared within the spreadsheet. The new tabs will not have tab color. Below is a general description of the different input and output tabs in the spreadsheet that will guide a user to generate the model statistics for each scenario.
 
-## Instruction Tab 
+### Instruction Tab 
 
 TuDu:  Documents model run description, year, and date and includes brief notes on how the spreadsheets are populated. The user will need to click the ‘Click here to import CSVs button’ to ensure all input files are imported to their respective tabs. All input files can be found in the Report folder of the model year run. 
 
 It is important to update this tab with the date of the run, its run year, and description. The dates highlighted in red are from the Calibration statistics. Their corresponding output tabs are red in color to provide distinction. 
 
-## Output Tabs 
+### Output Tabs 
 All the output tabs are automatically populated using data provided from the input files. The tabs that are created without color come from the model run’s results, and the tabs in red come from Calibration statistics. 
 
-### Model Statistics
+#### Model Statistics
 | Tab   | Description |
 |:----------|:-----------|
 | **Tour Frequency** | Summarizes the allocation of household (HH) tours by Home-Based School (SCH), Home-Based University (HBU), Home-Based Work (HBW), Home-Based Shop (HBS), and Home-Based Other (HBO).|
@@ -31,7 +31,7 @@ All the output tabs are automatically populated using data provided from the inp
 | **VMTCnty** | Summarizes VMT and speeds by county, time of day (AM Peak, PM Peak, Midday, Night) for each county.|
 | **Transit_Stats** | Summarizes transit passenger statistics by mode for each transit system including peak / offpeak and access mode. Summarizes passenger and vehicle miles and hours by system and mode. |
 
-### Calibration Statistics 
+#### Calibration Statistics 
 | Tab   | Description |
 |:----------|:-----------|
 | **Screenline** | Summarizes statistics for each screenline (should only be populated for calibration / base year runs). |
