@@ -15,45 +15,61 @@ Once the scenario is selected in the MRM drop down menu, choose "Create Scenario
 This will build the scenario from the master files and include the appropriate transit routes and roadway projects. Note that this step is REQUIRED prior to running the model and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step. Review input parameters as described in more detail below.
 
 # Custom Scenarios
-Custom scenarios can be created using the following steps.
+The current version of the MRM’s “Create Tour Directory” is tied to a batch routine file that copies the following:
 
-> 1. Create a folder in the "scenarios" directory and include the roadway project list with the appropriate project IDs.
+1. Metrolina Directory – all input files needed to run model components successfully.
+2. Run Subdirectory - all files needed to run the model scenario successfully. 
 
-New scenarios can inherit parameters from other scenarios becoming child scenarios or be created as a new scenario. In the "Scenario Selection" dropdown, Select "Design or Edit Model" to create a new scenario that uses the master files or the scenario to inherit from.
+Currently, the Run Subdirectory is tied to the scenario’s run year. This is important to note, as any changes the user makes specific to external station volumes, land use and/or transit must occur in the year folders of the MRM (Run Subdirectory). In contrast, any changes to the model network, project list, or tolls must occur in the MasterNet folder (Metrolina Directory).
 
-For this example, we set up a new scenario without inheriting anything by highlighting "Design or Edit Model" first.
+The following two examples detail why this distinction is important for scenario creation.
 
-<img width="349" alt="design_scenario" src="https://github.com/user-attachments/assets/5811e55b-e268-4cb4-ac52-641e234429d1">
+## Example 1 - Modified Land Use Scenario
+In this example, the user would like to run a Base Year scenario with modified land use file. To prepare for the scenario, the user first adds the modified land use file to the 2022 Run Subdirectory folder as seen below. After the modified land use file is placed in the Run Subdirectory, the following steps are needed. 
 
-This will have the same parameters as the base year scenario, but importantly, any changes made to the base scenario's parameters will not affect the test scenario. For child scenarios, changes made to parent scenarios are inherited from the child scenario.
-
-> 2. From the "Add/Remove Scenario" menu item dropdown, choose the "Add a New Scenario" button. 
-
-Name the new scenario and create a location for the output folder, accepting all other defaults, and click "OK". Click "OK" again to close the scenario dialog box.
-
-![image](https://github.com/user-attachments/assets/c1976f3c-592f-4dbd-bc44-34034bc8b9cf)
+![image](https://github.com/user-attachments/assets/db17ad8a-cd64-4cf3-a308-c89743511c94)
 
 
-> 3. Check/modify common scenario input parameters:
+> 1. From the "Add/Remove Scenario" menu item dropdown, choose the "Add a New Scenario" button.
 
-Select the created scenario (e.g. test) from the scenario dropdown box and double click empty space in the flowchart to open the parameter editor, or select the "Modify Parameters" menu option.
+![image](https://github.com/user-attachments/assets/6086a417-228a-458d-929e-ab26f9899adc)
 
-![image](https://github.com/user-attachments/assets/4c1be4fc-6e42-4dfb-8573-da8ec1cf4c80)
+_Note: The user can choose to make the Scenario a “Child” of the Base Year Scenario or create a new “Parent” scenario. If the user chooses to make the scenario a “Child”, the new Scenario will inherit all parameters from the Parent: Base Year, including folder name.  In this situation, the user has decided to create a new “Parent” scenario and walk through the steps to ensure all input files are correct._
 
+> 2. From the "Add/Remove Scenario" dialog box, click “Add a New Scenario” and create a location for the output folder, accepting all other defaults, and click "OK". Click "OK" again to close the scenario dialog box.
 
-Make sure that the Scenario Folder is pointing to the correct location. To change it, click on the folder icon on the right. In the pop-up, select the folder location in the "Value" section and browse to the correct folder location in the dropdown.
+![image](https://github.com/user-attachments/assets/9eb20705-9db1-49c5-84ff-f2ace34986b9)
 
-If se data alterations are involved in this scenario (e.g. you're running the 2050 scenario), right click in the model panel beside the flow chart, select "master files" and then "Master SE". Click the icon to the right of the file name to select the edited se_xxxx.bin input file. Note that this is the se_xxxx.bin file that will be copied to the scenario folder (_name) as "scenario_se.bin". The SE data file is located here:
+![image](https://github.com/user-attachments/assets/45b11eb4-2bc9-477c-9d81-bab165dcd821)
 
-  Many of the model's parameters are stored in CSV files to make viewing them in GitHub easier. The flowchart can be used to browse to those files or open 
-  them in TransCAD. Currently, CSV files cannot be edited in TransCAD, but this is under active development.
+> 3. From the “Scenario Dropdown” menu select the new scenario.
 
-> 4. From the MRM menu, highlight the new scenario, and select "Create Scenario" from MRM menu option. 
+![image](https://github.com/user-attachments/assets/ebf4043e-6a52-401f-9422-3a386f952601)
 
-Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step.
+> 4. In the “Flow Chart Window”, right click in the white space and select “Edit Scenario Parameters”.
 
-# Run Scenarios
-The scenario can be run using the green play arrow in the toolbar. This is the most common method. Alternatively, individual model steps can be run by right clicking them in the flowchart and choosing the relevant option under the "Run" context menu. Note that "Run Model to Here" will run the model to this step but will not run this step.
+![image](https://github.com/user-attachments/assets/8d46fa1f-71f5-46a6-a812-34c9a4a7cc8c)
 
-![Run Individual Steps](https://github.com/user-attachments/assets/f7ad9d6c-777b-4a14-af7c-b7858454fb9b)
-***
+> 5. Select “Run Folders” from the side panel and update the Run Year and Scenario Name and click “Apply” .
+
+![image](https://github.com/user-attachments/assets/c366b237-0d55-49c4-a8be-6627312ffc12)
+
+![image](https://github.com/user-attachments/assets/c0ebdef3-8d3c-4795-bb1a-7744590042a4)
+
+> 6. Remember, the Land Use file will default the official land use for the run year. To update it to the modified Land Use file, select “Land Use” and click on the folder with the magnifier glass. When the dialog box opens, click “Choose File” and point it to it’s correct location.
+
+![image](https://github.com/user-attachments/assets/841bbe29-57f3-4bd5-a31b-e2d5e80dca00)```
+
+![image](https://github.com/user-attachments/assets/b999ec29-ddd9-466a-85cc-788b0be3c5e1)```
+
+![image](https://github.com/user-attachments/assets/90b583ac-8b6f-49a0-8329-ba9a64548f16)```
+
+> 7. Once the correct file location is selected, select “Apply” and then “OK” to close the “Scenario Parameters” 
+
+![image](https://github.com/user-attachments/assets/8aa9b582-d7da-4ae1-9e03-166b3e7835c4)
+
+> 8. The run files have now been update to reflect the modified land use file, the user can now click “Create Scenario” and then “Run” the model as needed.
+
+![image](https://github.com/user-attachments/assets/94e130f5-cfbb-46c8-b5af-82bc4e07a0c5)```
+
+## Example 2 - Modified Network and Project List
