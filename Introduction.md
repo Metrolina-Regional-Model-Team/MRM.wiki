@@ -8,13 +8,10 @@ The model can be downloaded in two ways:
 2. Clone the open source model repository from here: [Repo](https://github.com/Metrolina-Regional-Model-Team/MRM)
 The model downloaded from the repository will be the latest official version of the MRM. 
 
-**********Clone or unzip the model to your C:\Drive. Once cloned or unzipped locally, your path should read C:\MRM.********** 
-<u>If you miss this step the model will not compile properly.<u>
-
 # Open the model
 Find the 'tdm.model' file, drag and drop it into TransCAD (or from TC, use File -> Open).
 
-All model scripts are compiled automatically when the flowchart is opened. This simplifies model installation and also ensures that the latest scripts are used. Before beginning a run, ensure you have a minimum of 100 GB available on your C drive per HY run.
+All model scripts are compiled automatically when the flowchart is opened. This simplifies model installation and also ensures that the latest scripts are used. Before beginning a run, ensure you have a minimum of 100 GB available on your drive per HY run.
 
 # Model Numbering Convention
 MRM25(a)v(b).(c).(d)
