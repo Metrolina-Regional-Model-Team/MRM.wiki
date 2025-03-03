@@ -17,7 +17,7 @@ This will build the scenario from the master files and include the appropriate t
 # Running the Model
 Scenarios can be run using the green play arrow in the model toolbar. This is the most common method. Alternatively, the full model or individual model steps can be run by right clicking them in the flowchart and choosing the relevant option under the "Run" context menu. Note that "Run Model to Here" will run the model to this step but will not run this step.
 
-![image](https://github.com/user-attachments/assets/687653ed-e7b7-47d7-b6f8-732d88167ce7)
+<img width="566" alt="image" src="https://github.com/user-attachments/assets/8db903ce-3c0a-4864-bd19-6d1c311676f8" />
 
 # Model Parameters 
 This is a placeholder to add information on official run parameters. 
