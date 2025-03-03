@@ -1,4 +1,4 @@
-# Modifying TAZs and MasterLinks
+# Modifying Model Inputs
 This page explains the steps involved in editing and preparing the data for creating application scenarios. The majority of the model application scenarios involve: 
 
 * Adjusting socioeconomic data, and/or 
