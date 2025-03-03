@@ -12,7 +12,15 @@ Once the scenario is selected in the MRM drop down menu, choose "Create Scenario
 
 <img width="161" alt="create_scenario" src="https://github.com/user-attachments/assets/71e61c7b-8e38-45c3-a03f-eb40ed5c504d">
 
-This will build the scenario from the master files and include the appropriate transit routes and roadway projects. Note that this step is REQUIRED prior to running the model and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step. Review input parameters as described in more detail below.
+This will build the scenario from the master files and include the appropriate transit routes and roadway projects. Note that this step is REQUIRED prior to running the model and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step. 
+
+# Running the Model
+Scenarios can be run using the green play arrow in the model toolbar. This is the most common method. Alternatively, the full model or individual model steps can be run by right clicking them in the flowchart and choosing the relevant option under the "Run" context menu. Note that "Run Model to Here" will run the model to this step but will not run this step.
+
+![image](https://github.com/user-attachments/assets/687653ed-e7b7-47d7-b6f8-732d88167ce7)
+
+# Model Parameters 
+This is a placeholder to add information on official run parameters. 
 
 # Custom Scenarios
 The current version of the MRM’s “Create Tour Directory” is tied to a batch routine file that copies the following:
@@ -23,6 +31,8 @@ The current version of the MRM’s “Create Tour Directory” is tied to a batc
 Currently, the Run Subdirectory is tied to the scenario’s run year. This is important to note, as any changes the user makes specific to external station volumes, land use and/or transit must occur in the year folders of the MRM (Run Subdirectory). In contrast, any changes to the model network, project list, or tolls must occur in the MasterNet folder (Metrolina Directory).
 
 The following two examples detail why this distinction is important for scenario creation.
+
+## Scenario Parameters
 
 ## Example 1 - Modified Land Use Scenario
 In this example, the user would like to run a Base Year scenario with modified land use file. To prepare for the scenario, the user first adds the modified land use file to the 2022 Run Subdirectory folder as seen below. After the modified land use file is placed in the Run Subdirectory, the following steps are needed. 
