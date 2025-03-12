@@ -84,3 +84,10 @@ _Note: The user can choose to make the Scenario a “Child” of the Base Year S
 With the selected scenario from the scenario dropdown box, the user can double click the empty space in the flowchart to open the parameter editor or select the "Modify Parameters" menu option to view the scenario parameters. Within the “Scenario Parameters”, the user can update the Run Folders, and key input files such as the scenario’s land use and network files, and make adjustments to mode split and TOD factors.
 
 ![image](https://github.com/user-attachments/assets/fe4eca1a-c5ae-429d-9257-cd67a9cb3fb9)
+
+# Model Parameters
+Most parameters in the flowchart are not meant to be edited during model application. This includes things like logit coefficients and other calibrated/validated model parameters. However, some model parameters are exposed to allow for scenario analysis to change.
+To view the “Model Parameters”, right click in the white space of the model and select “Edit Model Parameters”. This will allow the user to view and modify parameters related to the model such as Mode Split and Time of Day factors. In addition, the user can add additional model parameters.
+
+![image](https://github.com/user-attachments/assets/2a4687e9-51cc-4ba8-a0d5-c6e0660aab53)
+
