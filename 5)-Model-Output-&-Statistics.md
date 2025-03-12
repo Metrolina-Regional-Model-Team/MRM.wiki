@@ -1,5 +1,8 @@
 ## Loaded Networks 
-Each model release includes the official loaded shapefiles within the Assets folder ([see releases](https://github.com/Metrolina-Regional-Model-Team/MRM/releases)). Each loaded shapefile is made up of its respective year’s network and assignment file (TOT_ASSN_HOT.bin). The network contains detailed assignment attributes by time of day including volumes, capacities, vehicle miles traveled, and vehicle hours traveled. 
+Each model release includes the official loaded shapefiles within the Assets Folder ([see releases](https://github.com/Metrolina-Regional-Model-Team/MRM/releases)). Each loaded shapefile is made up of its respective year’s network and assignment file (TOT_ASSN_HOT.bin). Each loaded shapefile is made up of its respective year’s network joined with the final assignment file (TOT_ASSN_HOT.bin). The network contains detailed assignment attributes by time of day including volumes, capacities, vehicle miles traveled, and vehicle hours traveled. This data can be opened in ArcGIS.
+
+## Loaded TAZs
+Each model release includes an official Socioeconomic Data (SE) database files and the Traffic Analysis Zones (TAZ) shapefile within its Assets Folder ([see releases](https://github.com/Metrolina-Regional-Model-Team/MRM/releases)). This data can be opened in ArcGIS. 
 
 ## RunStats
 The model statistics for each run can be tabulated for each model run using the “runstats” excel spreadsheet. This spreadsheet consists of a series of tabs that contain the model statistics for the key steps of the model running process. The runstats spreadsheet should be completed and reviewed for each model run. The spreadsheet creates formatted summary tables of the model output statistics produced as part of the full model run. Official model runstats for the calibration / base year and each horizon / future are located under the respective year in the Official Model Outputs folder of the official model distribution set (see Model Releases). 
