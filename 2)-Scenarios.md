@@ -30,10 +30,11 @@ Currently, the Run Subdirectory is tied to the scenario’s run year. This is im
 The two examples below detail why this distinction is important for scenario creation.
 
 ## Example 1 - Modified Land Use Scenario
-In this example, the user would like to run a Base Year scenario with modified land use file. To prepare for the scenario, the user first adds the modified land use file to the 2022 Run Subdirectory folder as seen below. After the modified land use file is placed in the Run Subdirectory, the following steps are needed. 
+In this example, the user needs to run a 2022 scenario with modified 2022 land use file. To prepare the scenario, the user first adds the modified land use file to the 2022 Run Subdirectory folder as seen below. 
 
 ![image](https://github.com/user-attachments/assets/db17ad8a-cd64-4cf3-a308-c89743511c94)
 
+After the modified land use file is placed in the Run Subdirectory, the following steps are needed.
 
 > 1. From the "Add/Remove Scenario" menu item dropdown, choose the "Add a New Scenario" button.
 
@@ -51,7 +52,7 @@ _Note: The user can choose to make the Scenario a “Child” of the Base Year S
 
 ![image](https://github.com/user-attachments/assets/ebf4043e-6a52-401f-9422-3a386f952601)
 
-> 4. In the “Flow Chart Window”, right click in the white space and select “Edit Scenario Parameters”.
+> 4. In the “Flow Chart Window”, right click in the white space and select “Edit Scenario Parameters” or simply double click.
 
 ![image](https://github.com/user-attachments/assets/8d46fa1f-71f5-46a6-a812-34c9a4a7cc8c)
 
@@ -61,7 +62,7 @@ _Note: The user can choose to make the Scenario a “Child” of the Base Year S
 
 ![image](https://github.com/user-attachments/assets/c0ebdef3-8d3c-4795-bb1a-7744590042a4)
 
-> 6. Remember, the Land Use file will default the official land use for the run year. To update it to the modified Land Use file, select “Land Use” and click on the folder with the magnifier glass. When the dialog box opens, click “Choose File” and point it to it’s correct location.
+> 6. Remember, the Land Use file will default the official land use for the run year. To update it to the modified Land Use file, select “Land Use” and click on the folder with the magnifier glass. When the dialog box opens, click “Choose File” and point it to its correct location.
 
 ![image](https://github.com/user-attachments/assets/841bbe29-57f3-4bd5-a31b-e2d5e80dca00)```
 
