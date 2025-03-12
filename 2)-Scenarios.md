@@ -19,20 +19,15 @@ Scenarios can be run using the green play arrow in the model toolbar. This is th
 
 <img width="566" alt="image" src="https://github.com/user-attachments/assets/8db903ce-3c0a-4864-bd19-6d1c311676f8" />
 
-# Model Parameters 
-This is a placeholder to add information on official run parameters. 
-
 # Custom Scenarios
 The current version of the MRM’s “Create Tour Directory” is tied to a batch routine file that copies the following:
 
 1. Metrolina Directory – all input files needed to run model components successfully.
 2. Run Subdirectory - all files needed to run the model scenario successfully. 
 
-Currently, the Run Subdirectory is tied to the scenario’s run year. This is important to note, as any changes the user makes specific to external station volumes, land use and/or transit must occur in the year folders of the MRM (Run Subdirectory). In contrast, any changes to the model network, project list, or tolls must occur in the MasterNet folder (Metrolina Directory).
+Currently, the Run Subdirectory is tied to the scenario’s run year. This is important to note, as any changes the user makes specific to external station volumes, land use and/or transit must occur in the year folders of the MRM (Run Subdirectory). In contrast, any changes to the model network, project list, or tolls must occur in the MasterNet folder (Metrolina Directory). 
 
-The following two examples detail why this distinction is important for scenario creation.
-
-## Scenario Parameters
+The two examples below detail why this distinction is important for scenario creation.
 
 ## Example 1 - Modified Land Use Scenario
 In this example, the user would like to run a Base Year scenario with modified land use file. To prepare for the scenario, the user first adds the modified land use file to the 2022 Run Subdirectory folder as seen below. After the modified land use file is placed in the Run Subdirectory, the following steps are needed. 
@@ -83,3 +78,8 @@ _Note: The user can choose to make the Scenario a “Child” of the Base Year S
 ![image](https://github.com/user-attachments/assets/94e130f5-cfbb-46c8-b5af-82bc4e07a0c5)```
 
 ## Example 2 - Modified Network and Project List
+
+# Scenario Parameters
+With the selected scenario from the scenario dropdown box, the user can double click the empty space in the flowchart to open the parameter editor or select the "Modify Parameters" menu option to view the scenario parameters. Within the “Scenario Parameters”, the user can update the Run Folders, and key input files such as the scenario’s land use and network files, and make adjustments to mode split and TOD factors.
+
+![image](https://github.com/user-attachments/assets/fe4eca1a-c5ae-429d-9257-cd67a9cb3fb9)
