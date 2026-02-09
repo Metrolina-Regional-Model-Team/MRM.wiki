@@ -1,5 +1,7 @@
 # TransCAD Version
-The current version of the MRM requires TransCAD Version 10.0 Build 40615 64-bit. A warning message will appear when opening the flow chart if you have an previous version of TC on your computer or an earlier build version. To match the MRM's official model results, you will need configure TransCAD Preferences to run the model using 16 threads.
+The current version of the MRM requires TransCAD Version 10.0, Build 40615 (64-bit). A warning message will appear when opening the flow chart if an earlier version of TransCAD or an older build is installed on your computer.
+
+To ensure that partners across all State DOTs are able to replicate the official model results, the model’s code automatically sets TransCAD Preferences to run using 16 processing threads.
 
 # Download the model
 The model can be downloaded in two ways:
