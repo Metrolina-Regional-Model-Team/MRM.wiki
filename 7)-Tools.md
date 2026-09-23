@@ -1,39 +1,16 @@
 # Select Link Analysis Tool — User Guide
 
-This page walks a new user through running the Select Link Analysis tool (`HwyAssn_SelectLink_dbox`), including the HOT (managed lane) assignment option, from start to finish.
+Select link analysis identifies where the traffic on a specific link of your highway network is coming from and going to, by tracing the origin-destination trips that actually use that link — including, when run with HOT assignment, how many of those trips are paying to use the managed lanes.
 
-> **📸 Screenshot placeholder** — Add a screenshot of the full toolbox dialog here once it's open, so users can orient themselves before following the numbered steps below.
-> `![Toolbox overview](images/00-toolbox-overview.png)`
 
 ---
 
-## Before You Start
-
-### ⚠️ Requirement: You must have a completed, full model run
+### ⚠️ Requirement: You must have a complete, full model run
 
 **Do not attempt to run this tool on a partial or incomplete model run.** Select link analysis re-runs the highway assignment for one or more time periods using the same inputs, capacities, and (for HOT) the same feedback settings as the full model run. If the model run isn't complete, the tool either won't find the files it needs or — worse — will run "successfully" against stale or mismatched inputs and give you numbers that don't match the model.
 
 Technically, the tool only touches a handful of files (the network, the OD matrices, and — for HOT — one prior assignment bin per period). But requiring a **full, completed model run** before you start is the safest way to guarantee:
 
-- The network `.dbd` has every field the assignment needs (capacities, `TTfree`, `alpha`/`beta`, and — for HOT — `HOTAB`/`HOTBA`).
-- The OD matrices in `tod2\` are the final, converged trip tables, not an intermediate iteration.
-- The `Assn_<period>.bin` files (used to seed HOT travel times) are the ones the model actually used, not an old run left over from a prior version.
-
-**Bottom line: run the full model first. Only start the select link tool once that run has finished without errors.**
-
-### What you'll need before opening the tool
-
-| Item | Where it comes from |
-|---|---|
-| The completed model **run directory** | Your full model run |
-| The **network file** (`.dbd`) used by that run | Inside the run directory |
-| An **empty output folder** you control | Create one yourself, e.g. `...\SelectLink_204494\` |
-| The **link ID** you want to trace | From your network, GIS, or model documentation |
-| *(HOT runs only)* `trnpnlty.bin` | One folder above the run directory |
-| *(HOT runs only)* `HOT_Table.hot` | One folder above the run directory |
-| *(HOT runs only)* `Assn_AMPeak.bin`, `Assn_Midday.bin`, `Assn_PMPeak.bin`, `Assn_Night.bin` | In the `HwyAssn` subfolder of the run directory (written by the full model run) |
-
-If any of the HOT items above are missing, the tool will still run — but it will fall back to seeding HOT travel times from free-flow speeds and show a warning message. This is expected behavior, not a crash, but results will differ from the model's HOT assignment. See [Troubleshooting](#troubleshooting) below.
 
 ---
 
@@ -44,7 +21,7 @@ If any of the HOT items above are missing, the tool will still run — but it wi
 3. The **SelectLink** dialog box opens.
 
 > **📸 Screenshot placeholder**
-> `![Opening the tool](images/01-open-tool.png)`
+> `![image](https://github.com/user-attachments/assets/f51667e4-01a1-41ce-93aa-15f9712d1a8a)`
 
 ---
 
