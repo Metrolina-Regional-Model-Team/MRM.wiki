@@ -4,8 +4,7 @@ Select link analysis identifies where the traffic on a specific link of your hig
 
 
 ---
-
-### ⚠️ Requirement: You must have a complete, full model run
+⚠️ Requirement: You must have a complete, full model run
 
 **Do not attempt to run this tool on a partial or incomplete model run.** Select link analysis re-runs the highway assignment for one or more time periods using the same inputs, capacities, and (for HOT) the same feedback settings as the full model run. If the model run isn't complete, the tool either won't find the files it needs or — worse — will run "successfully" against stale or mismatched inputs and give you numbers that don't match the model.
 
