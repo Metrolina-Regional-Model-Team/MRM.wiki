@@ -18,6 +18,7 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 1. Open the model in TransCAD.
 2. Select a Scenario.
+
 ![image](https://github.com/user-attachments/assets/22b851a9-c37c-4862-a86e-71fb4c48b61e)
 3. Next go to Metrolina > Tools > Select Link Analysis. 
 4. The Select Link dialog box opens.
