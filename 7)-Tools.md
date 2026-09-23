@@ -81,7 +81,7 @@ Click **"Run Select Link"**.
 
 ---
 
-## Step 8 — Run "Tot Assn" to Get the Combined Summary Table
+## Step 7 — Run "Tot Assn" to Get the Combined Summary Table
 
 After all four time periods—AM, Midday, PM, and Night—have been run and their .bin files generated, click “Tot Assn.”
 
@@ -97,6 +97,6 @@ The file is written to the output folder and contains directional volumes (VolAM
 
 ---
 
-## Step 9 — Review Your Results
+## Step 8 — Review Your Results
 
 Open `Tot_Assn_<linkID>.dbf` in TransCAD (or Excel) to review link-by-link volumes and select-link shares. The `selVol*` columns tell you how much of each link's volume is made up of trips that passed through your selected link.
