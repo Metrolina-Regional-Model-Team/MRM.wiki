@@ -89,7 +89,7 @@ After all four time periods—AM, Midday, PM, and Night—have been run and thei
 This combines all four periods into a single daily summary table:
 
 
-Tot_Assn_<linkID>.dbf
+Tot_Assn_(linkID).dbf
 
 
 The file is written to the output folder and contains directional volumes (VolAMAB, VolAMBA, VolMIAB, …), select-link volumes (selVolAMAB, …), and daily totals (Tot_Vol, TOTselVol) for every link on the network.
