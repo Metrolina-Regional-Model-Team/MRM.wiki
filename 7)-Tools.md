@@ -21,7 +21,8 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 3. The **SelectLink** dialog box opens.
 
 > **📸 Screenshot placeholder**
-> ![image](https://github.com/user-attachments/assets/f51667e4-01a1-41ce-93aa-15f9712d1a8a)
+> ![image](https://github.com/user-attachments/assets/22b851a9-c37c-4862-a86e-71fb4c48b61e)
+
 
 ---
 
