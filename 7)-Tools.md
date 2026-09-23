@@ -21,9 +21,7 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 ![image](https://github.com/user-attachments/assets/22b851a9-c37c-4862-a86e-71fb4c48b61e)
 3. Next go to Metrolina > Tools > Select Link Analysis. 
 4. The Select Link dialog box opens.
-![image](https://github.com/user-attachments/assets/016f81f2-5248-406c-82a0-acbd89d54ab9)
-
-
+![image](https://github.com/user-attachments/assets/8901dc8f-8d1a-41e6-a099-3bc3ecfbb931)
 
 
 
