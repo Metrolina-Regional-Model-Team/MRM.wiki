@@ -1,4 +1,4 @@
-# Select Link Analysis Tool — User Guide
+# Select Link Analysis Tool
 
 Select link analysis identifies where the traffic on a specific link of your highway network is coming from and going to, by tracing the origin-destination trips that actually use that link — including, when run with HOT assignment, how many of those trips are paying to use the managed lanes.
 
