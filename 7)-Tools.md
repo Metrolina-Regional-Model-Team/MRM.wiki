@@ -9,7 +9,7 @@ Select link analysis identifies where the traffic on a specific link of your hig
 
 **Do not attempt to run this tool on a partial or incomplete model run.** Select link analysis re-runs the highway assignment for one or more time periods using the same inputs, capacities, and (for HOT) the same feedback settings as the full model run. If the model run isn't complete, the tool either won't find the files it needs or — worse — will run "successfully" against stale or mismatched inputs and give you numbers that don't match the model.
 
-Technically, the tool only touches a handful of files (the network, the OD matrices, and — for HOT — one prior assignment bin per period). But requiring a **full, completed model run** before you start is the safest way to guarantee:
+Technically, the tool only touches a handful of files (the network, the OD matrices, and — for HOT — one prior assignment bin per period). But requiring a **full, completed model run** before running the tool is the safest way to ensure consistent results.
 
 
 ---
@@ -34,45 +34,34 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 1. Click the "Directory Location" button to choose any one of the scenario folders of your completed model run.
 
-<img width="390" height="285" alt="image" src="https://github.com/user-attachments/assets/0c894994-1d6a-459a-ad7d-dcfbc9af5dd1" />
+![image](https://github.com/user-attachments/assets/0c894994-1d6a-459a-ad7d-dcfbc9af5dd1)
 
-2. Click the second button ("Network File") and **choose the network `.dbd`** file used by that run. This is typically inside the run directory you just selected.
-3. Click the third button ("Output Location") and **choose (or create) an empty output folder**. This is where your select link results will be written — keep it separate from the model's own output so you don't overwrite anything.
+2. Click the second button ("Network File") and **choose the network `.dbd`** file used by that run. This is typically inside the run directory just selected earlier.
 
-> **📸 Screenshot placeholder** — one screenshot per sub-step works well here.
-> `![Choosing run directory](images/02a-choose-directory.png)`
-> `![Choosing network file](images/02b-choose-network.png)`
-> `![Choosing output folder](images/02c-choose-output.png)`
+![image](https://github.com/user-attachments/assets/403fccf9-f5e2-44a6-9b91-11c570d43f68)
+
+3. Click the third button ("Output Location") and **choose (or create) an empty output folder**. This is where your select link results will be written.
+
 
 ---
 
-## Step 3 — Select the Time Period(s) to Run
+## Step 3 — Thread Count and Select the Time Period(s) to Run
 
-Check the box for each time period you want to analyze:
+By default, the Threads field displays the number of threads currently being used by TransCAD. Enter a different number in the Threads field to use more or fewer threads for the current run. Minor variations may occur when the number of threads is changed.
 
-- ☐ **AM PEAK**
-- ☐ **MIDDAY**
-- ☐ **PM PEAK**
-- ☐ **NIGHT**
+Select the checkbox for each time period to be analyzed. Multiple time periods can be selected; when Run is clicked, the tool analyzes each selected period in sequence.
 
-You can check more than one box — the tool will run each checked period in sequence when you click Run.
 
-> **📸 Screenshot placeholder**
-> `![Selecting time periods](images/03-select-periods.png)`
+ℹ Note
+The tool automatically restores TransCAD's original thread setting when the run finishes (or if it fails).
+
 
 ---
 
 ## Step 4 — Choose Regular or HOT Assignment
 
-Check **"HOT Assignment?"** only if you want the select link to run through the iterative HOT (managed lane) assignment — the same procedure the full model uses for networks with toll/managed lanes.
+Check "HOT Assignment" only when the select link should run through the iterative HOT (managed lane) assignment. Leave it unchecked for a standard (non-HOT) select link assignment.
 
-- **Leave it unchecked** for a standard (non-HOT) select link assignment.
-- **Check it** if your network has HOV/HOT/tollonly lanes (funcl 22–25, 82–83) and you want the select link results to reflect the managed-lane diversion logic.
-
-> ⚠️ If you check this box but your network does **not** have `HOTAB`/`HOTBA` fields, the tool will stop and show an error message rather than run an incorrect assignment.
-
-> **📸 Screenshot placeholder**
-> `![HOT assignment checkbox](images/04-hot-checkbox.png)`
 
 ---
 
@@ -82,8 +71,7 @@ Check **"HOT Assignment?"** only if you want the select link to run through the 
 2. A small dialog pops up — type in the **Link ID** you want to trace (the numeric ID from your network's link layer).
 3. Click **Continue**.
 
-> **📸 Screenshot placeholder**
-> `![Entering link ID](images/05-enter-link-id.png)`
+![image](https://github.com/user-attachments/assets/cdea88c9-68b8-4ba5-ae84-634140c643ea)
 
 ---
 
