@@ -20,7 +20,6 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 2. Load the tool (`HwyAssn_SelectLink_dbox`) from the toolbox / macro menu, however your organization normally launches it.
 3. The **SelectLink** dialog box opens.
 
-> **📸 Screenshot placeholder**
 > ![image](https://github.com/user-attachments/assets/22b851a9-c37c-4862-a86e-71fb4c48b61e)
 
 
