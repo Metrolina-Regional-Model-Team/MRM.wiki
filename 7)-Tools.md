@@ -73,48 +73,18 @@ Check "HOT Assignment" only when the select link should run through the iterativ
 
 ![image](https://github.com/user-attachments/assets/cdea88c9-68b8-4ba5-ae84-634140c643ea)
 
----
-
-## Step 6 — (Optional) Set the Thread Count
-
-By default, the **Threads** box shows the number of threads TransCAD is currently using. You normally don't need to change this.
-
-If you want to use more or fewer threads for this run (e.g., to speed things up on a machine with many cores, or to leave room for other work), type the number you want in the **Threads** field.
-
-> ℹ️ The tool automatically restores TransCAD's original thread setting when the run finishes (or if it fails), so you don't need to change it back yourself.
-
-> **📸 Screenshot placeholder**
-> `![Thread count field](images/06-thread-count.png)`
 
 ---
 
-## Step 7 — Run the Select Link Assignment
+## Step 6 — Run the Select Link Assignment
 
 Click **"Run Select Link"**.
-
-- If you left "HOT Assignment?" unchecked, the tool runs a standard MMA assignment for each checked period and writes the select link flow table and critical (select link) matrix.
-- If you checked "HOT Assignment?", the tool runs the full iterative HOT procedure (typically several feedback loops) for each checked period, finishing with a select-link pass on the final iteration. **This will take noticeably longer than a regular run** — HOT assignment rebuilds and re-skims two networks (general purpose and managed-lane) and re-runs a 10-class assignment on every iteration.
-
-While it runs, TransCAD will show its usual progress/status windows for network building, skimming, and assignment. This is normal — let it finish.
-
-> **📸 Screenshot placeholder** — capture the progress window if possible.
-> `![Running select link](images/07-run-progress.png)`
-
-### What gets written where
-
-| File | Location | Produced by |
-|---|---|---|
-| `selectlink_AM_<linkID>.bin` (+ `.dcb`) | Output folder | AM PEAK |
-| `selectlink_MID_<linkID>.bin` | Output folder | MIDDAY |
-| `selectlink_PM_<linkID>.bin` | Output folder | PM PEAK |
-| `selectlink_NI_<linkID>.bin` | Output folder | NIGHT |
-| `ODHwyVeh_<period>Select.mtx` | `<run directory>\tod2\` | each checked period — the select-link O-D matrix |
 
 ---
 
 ## Step 8 — Run "Tot Assn" to Get the Combined Summary Table
 
-Once you've run **all four time periods** for the link you're analyzing (AM, Midday, PM, and Night must all have been run and produced their `.bin` files), click **"Tot Assn"**.
+After all four time periods—AM, Midday, PM, and Night—have been run and their .bin files generated, click “Tot Assn.”
 
 This combines all four periods into a single daily summary table:
 
@@ -122,49 +92,12 @@ This combines all four periods into a single daily summary table:
 Tot_Assn_<linkID>.dbf
 ```
 
-written to your output folder, with directional volumes (`VolAMAB`, `VolAMBA`, `VolMIAB`, …), select-link volumes (`selVolAMAB`, …), and daily totals (`Tot_Vol`, `TOTselVol`) for every link on the network.
+The file is written to the output folder and contains directional volumes (VolAMAB, VolAMBA, VolMIAB, …), select-link volumes (selVolAMAB, …), and daily totals (Tot_Vol, TOTselVol) for every link on the network.
 
-> ⚠️ **Tot Assn requires all four period `.bin` files to already exist in the output folder.** If you only ran, say, AM PEAK and PM PEAK, Tot Assn will fail trying to open the missing Midday/Night files. Run all four periods first, or edit the output folder path so it's pointing at a location where all four already exist.
-
-> **📸 Screenshot placeholder**
-> `![Tot Assn button and output](images/08-tot-assn.png)`
+> ⚠️ **Tot Assn requires all four period `.bin` files to already exist in the output folder.**
 
 ---
 
 ## Step 9 — Review Your Results
 
 Open `Tot_Assn_<linkID>.dbf` in TransCAD (or Excel) to review link-by-link volumes and select-link shares. The `selVol*` columns tell you how much of each link's volume is made up of trips that passed through your selected link.
-
-> **📸 Screenshot placeholder**
-> `![Reviewing results](images/09-review-results.png)`
-
----
-
-## Troubleshooting
-
-| Message / Symptom | What it means | What to do |
-|---|---|---|
-| *"HOT Select Link - ERROR: HOTAB / HOTBA fields not found..."* | You checked "HOT Assignment?" but the network doesn't have managed-lane toll fields. | Uncheck HOT Assignment and run the standard path, or confirm you selected the right network file. |
-| *"...seed assignment bin not found. Looked for: ..."* followed by a list of paths | The tool couldn't find `Assn_<period>.bin` in the expected `HwyAssn` subfolder. | Confirm the full model run actually completed and wrote these files. HOT travel times will be seeded from free-flow speeds instead — results will be close, but not identical, to the model's HOT output. |
-| *"HOT HwyAssn - ERROR, HOT_Table.bin doesn't exist"* / *"HOT_Table.hot doesn't exist"* | `HOT_Table.hot` isn't in the expected folder one level above the run directory. | Locate the file from your model setup and place it in the correct folder, then re-run. |
-| Volumes are close to, but not exactly matching, the full model's HOT output | Small differences (well under 1%) are normal — they reflect the MMA solver's convergence tolerance, not an error. | If differences are larger, double check that the HOT iteration count, convergence, and impedance weight settings in the tool match the values used in the full model run. |
-| "Enter a Link ID first" message when clicking Run | You clicked Run Select Link before entering a link ID. | Click "Enter Link ID" and enter a value, then click Run again. |
-| Tot Assn fails / can't find a file | Not all four periods have been run yet for this link ID. | Run AM PEAK, MIDDAY, PM PEAK, and NIGHT (with the same link ID and output folder) before clicking Tot Assn. |
-
----
-
-## Quick Reference Checklist
-
-Print or copy this list for a fast run-through once you're familiar with the tool:
-
-- [ ] Full model run completed without errors
-- [ ] Run directory selected
-- [ ] Network file selected
-- [ ] Output folder selected (empty, dedicated to this link)
-- [ ] Time period(s) checked
-- [ ] HOT Assignment checked/unchecked as appropriate
-- [ ] Link ID entered
-- [ ] Thread count confirmed (optional)
-- [ ] Run Select Link clicked, all checked periods completed
-- [ ] (If summarizing) All four periods run, then Tot Assn clicked
-- [ ] Results reviewed in `Tot_Assn_<linkID>.dbf`
