@@ -1,12 +1,12 @@
 # Select Link Analysis Tool
 
-Select link analysis identifies where the traffic on a specific link of your highway network is coming from and going to, by tracing the origin-destination trips that actually use that link — including, when run with HOT assignment, how many of those trips are paying to use the managed lanes.
+Select link analysis identifies where the traffic on a specific link of a highway network is coming from and going to, by tracing the origin-destination trips that actually use that link — including, when run with HOT assignment, how many of those trips are paying to use the managed lanes.
 
 
 ---
-**⚠️ Requirement: You must have a complete, full model run**
+**⚠️ Requirement: Must have a complete, full model run**
 
-**Do not attempt to run this tool on a partial or incomplete model run.** Select link analysis re-runs the highway assignment for one or more time periods using the same inputs, capacities, and (for HOT) the same feedback settings as the full model run. If the model run isn't complete, the tool either won't find the files it needs or — worse — will run "successfully" against stale or mismatched inputs and give you numbers that don't match the model.
+**Do not attempt to run this tool on a partial or incomplete model run.** Select link analysis re-runs the highway assignment for one or more time periods using the same inputs, capacities, and (for HOT) the same feedback settings as the full model run. If the model run isn't complete, the tool either won't find the files it needs or — worse — will run "successfully" against stale or mismatched inputs and give the numbers that don't match the model.
 
 Technically, the tool only touches a handful of files (the network, the OD matrices, and — for HOT — one prior assignment bin per period). But requiring a **full, completed model run** before running the tool is the safest way to ensure consistent results.
 
@@ -29,9 +29,9 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 ---
 
-## Step 2 — Point the Tool at Your Completed Model Run
+## Step 2 — Point the Tool at Completed Model Run
 
-1. Click the "Directory Location" button to choose any one of the scenario folders of your completed model run.
+1. Click the "Directory Location" button to choose any one of the scenario folders of the completed model run.
 
 ![image](https://github.com/user-attachments/assets/0c894994-1d6a-459a-ad7d-dcfbc9af5dd1)
 
@@ -39,7 +39,7 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 ![image](https://github.com/user-attachments/assets/403fccf9-f5e2-44a6-9b91-11c570d43f68)
 
-3. Click the third button ("Output Location") and **choose (or create) an empty output folder**. This is where your select link results will be written.
+3. Click the third button ("Output Location") and **choose (or create) an empty output folder**. This is where select link results will be written.
 
 
 ---
@@ -67,7 +67,7 @@ Check "HOT Assignment" only when the select link should run through the iterativ
 ## Step 5 — Enter the Link ID
 
 1. Click **"Enter Link ID"**.
-2. A small dialog pops up — type in the **Link ID** you want to trace (the numeric ID from your network's link layer).
+2. A small dialog pops up — enter the Link ID to be traced (the numeric ID from the network’s link layer).
 3. Click **Continue**.
 
 ![image](https://github.com/user-attachments/assets/cdea88c9-68b8-4ba5-ae84-634140c643ea)
@@ -97,6 +97,6 @@ The file is written to the output folder and contains directional volumes (VolAM
 
 ---
 
-## Step 8 — Review Your Results
+## Step 8 — Review Results
 
-Open `Tot_Assn_<linkID>.dbf` in TransCAD (or Excel) to review link-by-link volumes and select-link shares. The `selVol*` columns tell you how much of each link's volume is made up of trips that passed through your selected link.
+Open `Tot_Assn_<linkID>.dbf` in TransCAD (or Excel) to review link-by-link volumes and select-link shares. The `selVol*` columns show how much of each link’s volume consists of trips that passed through the selected link.
