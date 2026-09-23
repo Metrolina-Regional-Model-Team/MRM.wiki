@@ -16,9 +16,10 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 ## Step 1 — Open the Tool
 
-1. Open TransCAD.
-2. Load the tool (`HwyAssn_SelectLink_dbox`) from the toolbox / macro menu, however your organization normally launches it.
-3. The **SelectLink** dialog box opens.
+1. Open the model in TransCAD.
+2. Select a Scenario.
+3. Next go to Metrolina > Tools > Select Link Analysis. 
+4. The Select Link dialog box opens.
 
 ![image](https://github.com/user-attachments/assets/22b851a9-c37c-4862-a86e-71fb4c48b61e)
 
