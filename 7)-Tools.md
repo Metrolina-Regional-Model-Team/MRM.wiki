@@ -34,7 +34,7 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 1. Click the "Directory Location" button to choose the run directory of the completed model run.
 
-alt="image" src="https://github.com/user-attachments/assets/49c797af-f25d-4da4-a949-80e747f8158b"
+<img width="395" height="291" alt="image" src="https://github.com/user-attachments/assets/b6bd1d2c-b385-4ae5-bcd2-4d64c314d3fe" />
 
 
 2. Click the second button ("Network File") and **choose the network `.dbd`** file used by that run. This is typically inside the run directory you just selected.
