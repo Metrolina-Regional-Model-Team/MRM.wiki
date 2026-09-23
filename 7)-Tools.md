@@ -32,10 +32,9 @@ Technically, the tool only touches a handful of files (the network, the OD matri
 
 ## Step 2 — Point the Tool at Your Completed Model Run
 
-1. Click the "Directory Location" button to choose the run directory of the completed model run.
+1. Click the "Directory Location" button to choose any one of the scenario folders of your completed model run.
 
-<img width="395" height="291" alt="image" src="https://github.com/user-attachments/assets/b6bd1d2c-b385-4ae5-bcd2-4d64c314d3fe" />
-
+<img width="390" height="285" alt="image" src="https://github.com/user-attachments/assets/0c894994-1d6a-459a-ad7d-dcfbc9af5dd1" />
 
 2. Click the second button ("Network File") and **choose the network `.dbd`** file used by that run. This is typically inside the run directory you just selected.
 3. Click the third button ("Output Location") and **choose (or create) an empty output folder**. This is where your select link results will be written — keep it separate from the model's own output so you don't overwrite anything.
