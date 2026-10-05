@@ -3,6 +3,16 @@ The current version of the MRM requires TransCAD Version 10.0, Build 40615 (64-b
 
 To ensure that partners across all State DOTs are able to replicate the official model results, the model’s code automatically sets TransCAD Preferences to run using 16 processing threads.
 
+As of 2022, Caliper achieved the best processing times using the latest Dell machines with 12-th gen Intel CPUs.
+
+Dell XPS Desktop 8950
+
+12th Gen Intel(R) Core(TM) i9-12900K processor (16-Core, 30MB Cache, 3.2GHz to 5.2GHz )
+Performance CPU liquid cooling (optional)
+64GB DDR5, 2x 32GB, at 4400MHz
+2TB M.2 PCIe NVMe solid state drive
+Windows 11 Pro (this is key for optimum performance)
+
 # Download the model
 The model can be downloaded in two ways:
 
