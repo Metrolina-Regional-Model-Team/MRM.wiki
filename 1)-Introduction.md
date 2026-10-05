@@ -35,3 +35,6 @@ MRM(a)v(b).(c)
 (c) moderate changes completed (capacity restrained assignment type or mode choice model parameter modification)
 
 For example, MRM25v1.3
+
+# More Information
+For more detailed model documentation please visit our **[GitHub Page]**(https://metrolina-regional-model-team.github.io/MRM/)
