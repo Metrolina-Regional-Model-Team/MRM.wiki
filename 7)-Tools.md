@@ -13,7 +13,7 @@ Start by creating a new scenario with the roadway changes you want to evaluate. 
 ![image](https://github.com/user-attachments/assets/3a4f8d7e-c54f-4e38-9eb9-49cf184a5123)
 
 ## Step 2 - Select Reference Scenario
-1. Browse and select the reference scenario that will be used as the basis of the analysis. Fixed demand or OD tables will be used from this scenario.
+1. Browse and select the reference scenario folder that has already been completed through the full model run. This scenario will be used as the basis of the analysis. Fixed demand or OD tables will be used from this scenario.
 
 ![image](https://github.com/user-attachments/assets/3d1fc195-67e9-469f-82b5-d494c7bdf76d)
 
