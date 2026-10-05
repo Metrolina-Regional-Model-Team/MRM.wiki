@@ -37,4 +37,4 @@ MRM(a)v(b).(c)
 For example, MRM25v1.3
 
 # More Information
-For more detailed model documentation please visit our **[GitHub Page]**(https://metrolina-regional-model-team.github.io/MRM/)
+For more detailed model documentation please visit our [GitHub Page](https://metrolina-regional-model-team.github.io/MRM/)
