@@ -1,3 +1,26 @@
+# Fixed OD Assignment
+
+A full model run is not always necessary when we are evaluating a relatively small change to the transportation network. In these situations, we can build on an existing scenario that has already established the travel demand. By keeping the demand consistent and applying it to the updated network, we can focus on understanding how the proposed change influences traffic patterns without repeating the entire modeling process. This tool allows you to perform exactly this type of analysis without having to rerun the entire travel demand model from scratch.
+
+Start by creating a new scenario with the roadway changes you want to evaluate. This could be a small change to a roadway attribute, or it could involve adding or removing a project from the network.
+
+## Step 1 — Open the Tool
+1. Open the model in TransCAD.
+2. Select a Scenario that we want to evaluate and/or we created with modified network from "Design or Edit Scenario" dropdown menu.
+2. Next go to Metrolina > Tools > Fixed OD Assignment. 
+3. The Fixed OD Assignment dialog box opens.
+![image](https://github.com/user-attachments/assets/3a4f8d7e-c54f-4e38-9eb9-49cf184a5123)
+
+## Step 2 - Select Reference Scenario
+1. Browse and select the reference scenario that will be used as the basis of the analysis. Fixed demand or OD tables will be used from this scenario.
+![image](https://github.com/user-attachments/assets/3d1fc195-67e9-469f-82b5-d494c7bdf76d)
+
+2. The Analysis Scenario will be the same exact scenario you selected earlier from dropdown menu.
+
+##Step 3 - Run the Tool
+Once you hit "Run", the tool will start running the analysis and once finished, you will see a message "Fixed OD Assignment Complete".
+
+
 # Select Link Analysis Tool
 
 Select link analysis identifies where the traffic on a specific link of a highway network is coming from and going to, by tracing the origin-destination trips that actually use that link — including, when run with HOT assignment, how many of those trips are paying to use the managed lanes.
