@@ -1,3 +1,13 @@
+# Link Diff Tool
+
+The main application of this tool is to identify spatial and attribute changes between two link layers. After selecting the base and new link layers, it generates two maps that visually highlight the differences between them.
+
+## Step 1 — Open the Tool
+1. Find it in the Metrolina drop down menu: Metrolina -> Tools -> Link Diff Tool
+2. A dialog box will pop up.
+
+![image](https://github.com/user-attachments/assets/174ac8c2-b523-4dbb-bde9-1611e480c757)
+
 # Fixed OD Assignment
 
 A full model run is not always necessary when we are evaluating a relatively small change to the transportation network. In these situations, we can build on an existing scenario that has already established the travel demand. By keeping the demand consistent and applying it to the updated network, we can focus on understanding how the proposed change influences traffic patterns without repeating the entire modeling process. This tool allows you to perform exactly this type of analysis without having to rerun the entire travel demand model from scratch.
