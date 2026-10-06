@@ -25,7 +25,7 @@ Clone or unzip the model to your local drive.
 # Open the model
 Find the 'tdm.model' file, drag and drop it into TransCAD (or from TC, use File -> Open).
 
-All model scripts are compiled automatically when the flowchart is opened. This simplifies model installation and also ensures that the latest scripts are used. Before beginning a run, ensure you have a minimum of 100 GB available on your drive per HY run.
+All model scripts are compiled automatically when the flowchart is opened. This simplifies model installation and also ensures that the latest scripts are used. Before beginning a run, ensure you have a minimum of 100 GB available on your drive per HY run. Runtime varies by horizon year, typically ranging from approximately 12 hours for the base year to 18 hours for the furthest horizon year.
 
 # Model Numbering Convention
 MRM(a)v(b).(c)
