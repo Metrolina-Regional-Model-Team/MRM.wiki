@@ -8,6 +8,18 @@ The main application of this tool is to identify spatial and attribute changes b
 
 ![image](https://github.com/user-attachments/assets/174ac8c2-b523-4dbb-bde9-1611e480c757)
 
+## Step 2 — Input and Output Files
+
+1. Input
+
+Old/base DBD: The original/unmodified layer. This will be displayed in the left map and any links deleted in the 'New DBD' will be highlighted.
+New DBD: The modified layer. This will be displayed in the right map, and any attribute or spatial changes will be highlighted.
+
+2. Output
+
+Two maps with selection sets are created to identify where changes have taken place.
+Note that the 'New DBD' is modified by having additional fields added. Existing fields are not modified.
+
 # Fixed OD Assignment
 
 A full model run is not always necessary when we are evaluating a relatively small change to the transportation network. In these situations, we can build on an existing scenario that has already established the travel demand. By keeping the demand consistent and applying it to the updated network, we can focus on understanding how the proposed change influences traffic patterns without repeating the entire modeling process. This tool allows you to perform exactly this type of analysis without having to rerun the entire travel demand model from scratch.
