@@ -10,9 +10,9 @@ The main application of this tool is to identify spatial and attribute changes b
 
 ## Step 2 — Input and Output Files
 
-### Input
+1. Input
 
-Old/base DBD: The original/unmodified layer. This will be displayed in the left map and any links deleted in the 'New DBD' will be highlighted.
+Old/Base DBD: The original/unmodified layer. This will be displayed in the left map and any links deleted in the 'New DBD' will be highlighted.
 New DBD: The modified layer. This will be displayed in the right map, and any attribute or spatial changes will be highlighted.
 
 2. Output
