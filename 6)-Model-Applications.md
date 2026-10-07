@@ -204,16 +204,6 @@ Anytime the TAZ zone structure is modified, the centroid connectors of the maste
 The master network is now modified. 
 
 # Modifying Transit Routes
-## Coding Transit Links in the Master Network 
-### Fixed Guideways
-Links – Guideway (30 or 40) should be fact type=U, lanesAB=1 and lanesBA=1, etc (add all necessary attributes); Must have walk to transit (85) and centcon to transit (92); A to B directions – Station Node should be B Node 
-
-Nodes – Nodes must be located at station locations, Node database must be edited for station data (List attributes ie Station=1) 
-
-### Park and Rides 
-Links – Network Connection/ drive to to PNR should be funcl 7 with B node at PNR Node, then funcl 85 to connect pnr (A node) to node where station location is (B Node); only one drive to pnr allowed (or multplie drive to pnr if turn penalties are added to prevent thru trips); 
-
-Nodes – PNR should be Station=2 
 
 ## Editing the Transit Route System
 In the Metrolina Regional Model, the highway layer is the underlying network for the transit route system. In order to run the model, the transit network must match the built highway network for each horizon year. Each time you make changes to the Master Roadway Layer, you must ensure that the transit routes reload and verify without any errors during Initial Processing. For example, after splitting a link in the highway network, if there is a transit route at that location (on top of the link), you must fix the transit route as well (See example below).  
