@@ -203,37 +203,35 @@ Anytime the TAZ zone structure is modified, the centroid connectors of the maste
 
 The master network is now modified. 
 
-## Transit Route System Editing 
-### Coding Transit Links in the Master Network 
-#### Fixed Guideways
+# Modifying Transit Routes
+## Coding Transit Links in the Master Network 
+### Fixed Guideways
 Links – Guideway (30 or 40) should be fact type=U, lanesAB=1 and lanesBA=1, etc (add all necessary attributes); Must have walk to transit (85) and centcon to transit (92); A to B directions – Station Node should be B Node 
 
 Nodes – Nodes must be located at station locations, Node database must be edited for station data (List attributes ie Station=1) 
 
-#### Park and Rides 
+### Park and Rides 
 Links – Network Connection/ drive to to PNR should be funcl 7 with B node at PNR Node, then funcl 85 to connect pnr (A node) to node where station location is (B Node); only one drive to pnr allowed (or multplie drive to pnr if turn penalties are added to prevent thru trips); 
 
 Nodes – PNR should be Station=2 
 
-### Modifying the Transit Route System
-In the Metrolina Regional Model, the highway layer is underlying network for the transit route system. Each time you make changes to the Master Roadway Layer, you must ensure that the transit routes reload and verify without any errors. For example, after splitting a link in the highway network, if there is a transit route at that location (on top of the link), you must fix the transit route as well (See example below).  
+## Editing the Transit Route System
+In the Metrolina Regional Model, the highway layer is the underlying network for the transit route system. In order to run the model, the transit network must match the built highway network for each horizon year. Each time you make changes to the Master Roadway Layer, you must ensure that the transit routes reload and verify without any errors during Initial Processing. For example, after splitting a link in the highway network, if there is a transit route at that location (on top of the link), you must fix the transit route as well (See example below).  
 
-The transit network must match the built highway network for each horizon year. A common error that occurs is when master network is edited, the user overlooks the transit route causing a mismatch between the master and transit network. This results in the transit route not loading properly and the transit portion of the model will not run. This problem must be addressed before a model run can be completed.  
-
-#### Adding, Removing, or Editing Routes 
+### Adding, Removing, or Editing Routes 
 To modify the Route System, use the Route System Editing toolbox located under the Route Systems tab. Once geographic edits are complete and the route system has been verified, the user should make the following data edits to the Vehicle Routes and/or Route Stops database as necessary: 
-•	Fill Stop Attributes – If editing stops, open the Route Stops dataview and fill fields as necessary. 
-•	Retag Stops to Nodes – In addition to manually filling the stop attributes, retag stops to nodes using the “Tag Stops to Nodes” tool (See Step 8, Example below). 
-•	Fill Route Attributes – If creating a new route, open the Vehicle Routes dataview and fill fields as necessary. 
-•	Recalculate Route Distance – In addition to manually filling the route attributes, recalculate the distance field using the “Compute Route Attributes” tool (See Step 9, Example below). 
+-	Fill Stop Attributes – If editing stops, open the Route Stops dataview and fill fields as necessary. 
+-	Retag Stops to Nodes – In addition to manually filling the stop attributes, retag stops to nodes using the “Tag Stops to Nodes” tool (See Step 8, Example below). 
+-	Fill Route Attributes – If creating a new route, open the Vehicle Routes dataview and fill fields as necessary. 
+-	Recalculate Route Distance – In addition to manually filling the route attributes, recalculate the distance field using the “Compute Route Attributes” tool (See Step 9, Example below). 
  
-In addition, editing the route system may also require updating the following files:  
-•	Station Database File (station_database.dbf) 
-•	Track ID File (Track_ID.dbf) 
-•	Transit Corridor File (transit_coridor_id.dbf) 
+In addition, editing the route system may also require updating the following files:
+-	Station Database File (station_database.dbf)
+-	Track ID File (Track_ID.dbf) 
+-	Transit Corridor File (transit_coridor_id.dbf) 
 
-####Example: Fixing a Transit Route after Network Editing 
-> 1. Run Initial Processing using the modified network; the run will crash and produce an error log for the routes (transysl.err) and  stops (transyss.err).  
+### Example: Fixing a Transit Route after Network Editing 
+> 1. Run Initial Processing using the modified network; the run will crash and produce an error log for the routes (transysl.err) and stops (transyss.err).  
   
 <img width="613" height="239" alt="image" src="https://github.com/user-attachments/assets/f1d00617-a59d-4aab-9d3c-1a1bb1996c9a" />
 
