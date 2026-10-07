@@ -203,3 +203,78 @@ Anytime the TAZ zone structure is modified, the centroid connectors of the maste
 
 The master network is now modified. 
 
+## Transit Route System Editing 
+### Coding Transit Links in the Master Network 
+#### Fixed Guideways
+Links – Guideway (30 or 40) should be fact type=U, lanesAB=1 and lanesBA=1, etc (add all necessary attributes); Must have walk to transit (85) and centcon to transit (92); A to B directions – Station Node should be B Node 
+
+Nodes – Nodes must be located at station locations, Node database must be edited for station data (List attributes ie Station=1) 
+
+#### Park and Rides 
+Links – Network Connection/ drive to to PNR should be funcl 7 with B node at PNR Node, then funcl 85 to connect pnr (A node) to node where station location is (B Node); only one drive to pnr allowed (or multplie drive to pnr if turn penalties are added to prevent thru trips); 
+
+Nodes – PNR should be Station=2 
+
+### Modifying the Transit Route System
+In the Metrolina Regional Model, the highway layer is underlying network for the transit route system. Each time you make changes to the Master Roadway Layer, you must ensure that the transit routes reload and verify without any errors. For example, after splitting a link in the highway network, if there is a transit route at that location (on top of the link), you must fix the transit route as well (See example below).  
+
+The transit network must match the built highway network for each horizon year. A common error that occurs is when master network is edited, the user overlooks the transit route causing a mismatch between the master and transit network. This results in the transit route not loading properly and the transit portion of the model will not run. This problem must be addressed before a model run can be completed.  
+
+#### Adding, Removing, or Editing Routes 
+To modify the Route System, use the Route System Editing toolbox located under the Route Systems tab. Once geographic edits are complete and the route system has been verified, the user should make the following data edits to the Vehicle Routes and/or Route Stops database as necessary: 
+•	Fill Stop Attributes – If editing stops, open the Route Stops dataview and fill fields as necessary. 
+•	Retag Stops to Nodes – In addition to manually filling the stop attributes, retag stops to nodes using the “Tag Stops to Nodes” tool (See Step 8, Example below). 
+•	Fill Route Attributes – If creating a new route, open the Vehicle Routes dataview and fill fields as necessary. 
+•	Recalculate Route Distance – In addition to manually filling the route attributes, recalculate the distance field using the “Compute Route Attributes” tool (See Step 9, Example below). 
+ 
+In addition, editing the route system may also require updating the following files:  
+•	Station Database File (station_database.dbf) 
+•	Track ID File (Track_ID.dbf) 
+•	Transit Corridor File (transit_coridor_id.dbf) 
+
+####Example: Fixing a Transit Route after Network Editing 
+> 1. Run Initial Processing using the modified network; the run will crash and produce an error log for the routes (transysl.err) and  stops (transyss.err).  
+  
+<img width="613" height="239" alt="image" src="https://github.com/user-attachments/assets/f1d00617-a59d-4aab-9d3c-1a1bb1996c9a" />
+
+
+> 2. Open the Transit Route System in the run folder; make the RegNet layer the working layer, select create under the Networks/Paths tab, and create a .net file. Leave all fields in the default setting.  
+  
+<img width="313" height="132" alt="image" src="https://github.com/user-attachments/assets/f9e541f3-2e6f-4ceb-8dd5-08ead02be262" />
+
+
+> 3. Make the Vehicle Routes layer the working layer; open the Route System Editing toolbox (located under the Route Systems tab) and resolve all errors listed in the error files. In this example, our edits from the Master Roadway Layer Editing section resulted in a gap on two routes.  
+
+<img width="844" height="459" alt="image" src="https://github.com/user-attachments/assets/e9e97be6-44e0-4127-9b2c-b8f1401fffef" />
+
+  
+> 4. Select Route 487, then select the “Insert into route(s)” tool under the third drop down arrow in the Route System Editing toolbox. Fill the gap in the direction of the route and click the green signal icon to save the edits. Repeat for Route 486 (the opposing route).  
+
+> 5. If stop errors exist, resolve those as well. In this example, our network edits did not affect any stops, but we will move a stop to an adjacent node for good measure: Select both routes, select “Move a route stop” under the fourth drop down arrow in the Route System Editing toolbox. Move the stops to the adjacent node and save the edits. 
+  
+<img width="676" height="415" alt="image" src="https://github.com/user-attachments/assets/764e896b-dfc7-4e02-9ea7-92c7107d385d" />
+
+
+> 6. Once changes are complete, select Reload under the Route Systems tab to reload the Route System; if errors remain, this will overwrite the existing error list with an updated error list.
+  
+> 7. Repeat steps 2 through 6 until the route system reloads successfully with no errors. 
+
+> 8. Once errors are resolved, select the “Tag Stops to Nodes” tool under the Public Transport tab; set the search distance to 0.02 (default is 0.2) and select the UserID field to store the data.  
+  
+<img width="326" height="219" alt="image" src="https://github.com/user-attachments/assets/3ac9bbbf-3a55-456a-ad89-8c22a23752fa" />
+
+
+> 9. In addition, select “Compute Route Attributes” from the Utilities drop-down arrow under the Public Transport tab; next to the Distance field, select Length and click OK. This will recalculate the Distance field for the Vehicle Routes database. 
+   
+<img width="651" height="609" alt="image" src="https://github.com/user-attachments/assets/d9ee3933-3c1b-4fda-88e9-9c1983a189a2" />
+
+
+> 10. Select Verify under the Route Systems tab to verify the route system (keep default settings); if successful, the route system layer is now complete.  
+   
+<img width="290" height="438" alt="image" src="https://github.com/user-attachments/assets/bb91a5a2-a183-43da-99d5-6c7a99404e64" />
+ 
+<img width="360" height="181" alt="image" src="https://github.com/user-attachments/assets/e49d863c-2bc6-472b-935a-f332360008bb" />
+
+
+> 11. Copy the edited transit files from the run folder to the horizon year folder, overwriting the existing files. 
+> 12. Re-run initial processing, this step should now successfully run through to completion. 
