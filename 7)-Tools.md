@@ -148,3 +148,19 @@ The file is written to the output folder and contains directional volumes (VolAM
 ## Step 8 — Review Results
 
 Open `Tot_Assn_<linkID>.dbf` in TransCAD (or Excel) to review link-by-link volumes and select-link shares. The `selVol*` columns show how much of each link’s volume consists of trips that passed through the selected link.
+
+# Delete Files
+
+This tool lets you choose between two slimmed down versions of model output. Doing such helps reduce scenario folder size by approximately 55-65 GB.
+
+## Step 1 — Open the Tool
+
+1. Find it in the Metrolina drop down menu: Metrolina -> Tools -> Delete Files
+2. A dialog box will pop up.
+
+![image](https://github.com/user-attachments/assets/cb2dd6a7-ce3b-482b-b9c5-0d320d53d385)
+
+## Step 2 — Choosing Scenario and Model Output Profile
+
+1. Click on browse and choose the scenario folder that you run the tool against.
+2. Select between two slimmed down model versions from the dropdown menu and hit "Delete Files".
