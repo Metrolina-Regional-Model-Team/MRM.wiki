@@ -164,3 +164,25 @@ This tool lets you choose between two slimmed down versions of model output. Doi
 
 1. Click on browse and choose the scenario folder that you run the tool against.
 2. Select between two slimmed down model versions from the dropdown menu and hit "Delete Files".
+
+# Loaded Shapefile
+
+## Step 1 — Open the Tool
+
+1. Open the Model in TransCAD and choose a scenario first from the dropdown menu.
+2. Then go to: Metrolina -> Tools -> Loaded Shapefile
+3. A dialog box will pop up.
+
+![image](https://github.com/user-attachments/assets/ab410af7-1dc3-4b5a-b25e-962b646b2b46)
+
+## Step 2 — Choosing Network and Final Assignment Output
+
+1. To choose the network, browse and choose the scenario folder
+
+![image](https://github.com/user-attachments/assets/2471e5e5-8a3d-4ee6-9f86-7dd813890ccd)
+
+2. Choose the HOT folder for the final assignment file by going to scenario folder > HwyAssn > HOT.
+Then click "Run"
+
+![image](https://github.com/user-attachments/assets/8cd693a0-0b3c-489e-8829-c4d327e34272)
+
