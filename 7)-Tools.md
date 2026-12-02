@@ -185,4 +185,5 @@ This tool lets you choose between two slimmed down versions of model output. Doi
 Then click "Run"
 
 ![image](https://github.com/user-attachments/assets/8cd693a0-0b3c-489e-8829-c4d327e34272)
-
+ 
+The final loaded shapefile along with metadata are exported to MRM > Metrolina > Scenario > Report > LoadedShapeFile 
